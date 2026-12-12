@@ -46,4 +46,12 @@ float division(int a, int b);
  * @return base a la puissance exposant
  */
 int puissance(int base, int exposant);
+/**
+ * @brief Calcule le reste d'une division
+ * @param a Numerateur
+ * @param b Denominateur
+ * @return Reste de a divise par b
+ * @note Retourne 0 si b = 0
+ */
+int modulo(int a, int b);
 #endif /* OPERATIONS_H */
