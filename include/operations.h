@@ -39,4 +39,11 @@ int multiplication(int a, int b);
  */
 float division(int a, int b);
 
+/**
+ * @brief Calcule la puissance d'un nombre
+ * @param base La base
+ * @param exposant L'exposant (positif ou nul)
+ * @return base a la puissance exposant
+ */
+int puissance(int base, int exposant);
 #endif /* OPERATIONS_H */
